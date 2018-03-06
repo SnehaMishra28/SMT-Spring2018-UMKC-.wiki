@@ -1,7 +1,7 @@
 Name: Sneha Mishra   
 Email: smccr@mail.umkc.edu  
 Professor: Yongjhi zheng  
-[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_labassignments/wiki/CS5551_(11_1)_LabAssignment_lab%236) 
+[MyGitHub](https://github.com/SnehaMishra28/SMT-Spring2018-UMKC-/wiki/Lab-%234) 
 
 # Objective
 
