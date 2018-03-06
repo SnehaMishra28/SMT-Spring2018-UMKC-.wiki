@@ -1,6 +1,6 @@
 Name: Sneha Mishra   
 Email: smccr@mail.umkc.edu  
-Professor: Yongjhi zheng  
+Professor: Yongjie Zheng  
 [MyGitHub](https://github.com/SnehaMishra28/SMT-Spring2018-UMKC-/wiki/Lab-%234) 
 
 # Objective
